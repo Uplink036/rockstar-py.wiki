@@ -1,1 +1,1 @@
-I a footer for everyone! MAybe add contact infor here?
+I a footer for everyone! MAybe add contact info here?
